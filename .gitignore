@@ -1,0 +1,7 @@
+target/
+data/
+backups/
+*.bak
+*.tmp
+.idea/
+*.iml
